@@ -11,7 +11,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:29:50.321721+00:00",
+    "fetched_at": "2026-12-02T00:30:27.121830+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es ciudad Mission de neutralidad climática 2030. Acceso prioritario vía NetZeroCities."
   },
@@ -27,7 +27,7 @@
     "budget": "",
     "call_id": "ERASMUS-EDU-2022-PI-ALL-INNO",
     "tags": "",
-    "fetched_at": "2026-11-30T17:29:50.321781+00:00",
+    "fetched_at": "2026-12-02T00:30:27.121892+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -43,7 +43,7 @@
     "budget": "",
     "call_id": "HORIZON-MISS-2021-CIT-02",
     "tags": "",
-    "fetched_at": "2026-11-30T17:29:50.321807+00:00",
+    "fetched_at": "2026-12-02T00:30:27.121917+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -59,7 +59,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:01.787825+00:00",
+    "fetched_at": "2026-12-02T00:30:37.953217+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
   },
@@ -75,7 +75,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:03.162479+00:00",
+    "fetched_at": "2026-12-02T00:30:38.884900+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Metro, tranvía, BizkaiBus. Proyecto SuperIsla."
   },
@@ -91,7 +91,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:03.162551+00:00",
+    "fetched_at": "2026-12-02T00:30:38.884964+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Metro, tranvía, BizkaiBus. Proyecto SuperIsla."
   },
@@ -107,7 +107,7 @@
     "budget": "",
     "call_id": "NEAR/ANK/2022/EA-RP/0056",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:03.162590+00:00",
+    "fetched_at": "2026-12-02T00:30:38.884998+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Metro, tranvía, BizkaiBus. Proyecto SuperIsla."
   },
@@ -123,7 +123,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:04.626571+00:00",
+    "fetched_at": "2026-12-02T00:30:40.784355+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -139,7 +139,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:04.626600+00:00",
+    "fetched_at": "2026-12-02T00:30:40.784388+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -155,7 +155,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:04.627737+00:00",
+    "fetched_at": "2026-12-02T00:30:40.785569+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -171,7 +171,23 @@
     "budget": "",
     "call_id": "CINEA/2023/OP/0020-PIN",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:04.627847+00:00",
+    "fetched_at": "2026-12-02T00:30:40.785654+00:00",
+    "relevance_level": "INFO",
+    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
+  },
+  {
+    "id": "5b272c0a-b51a-4dab-8a06-4b470a7c84b3",
+    "title": "Training for Energy Auditors and Technical Designers (TEAD)",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "Training for Energy Auditors and Technical Designers (TEAD)",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/5b272c0a-b51a-4dab-8a06-4b470a7c84b3",
+    "action_type": "",
+    "budget": "",
+    "call_id": "NEAR/IEV/2021/EA-RP/0041",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:30:40.785842+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -187,7 +203,7 @@
     "budget": "",
     "call_id": "LIFE-2025-PLP",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:10.239889+00:00",
+    "fetched_at": "2026-12-02T00:30:45.846736+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyectos de renaturalización en Zorrotzaurre y Abandoibarra. Plan Verde municipal."
   },
@@ -203,7 +219,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:15.905044+00:00",
+    "fetched_at": "2026-12-02T00:30:51.477716+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Comunidades energéticas en desarrollo (Otxarkoaga, Txurdinaga)."
   },
@@ -219,7 +235,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:15.905137+00:00",
+    "fetched_at": "2026-12-02T00:30:51.477801+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Comunidades energéticas en desarrollo (Otxarkoaga, Txurdinaga)."
   },
@@ -235,7 +251,7 @@
     "budget": "",
     "call_id": "HORIZON-CL6-2022-ZEROPOLLUTION-01",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:20.401732+00:00",
+    "fetched_at": "2026-12-02T00:30:55.596764+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Consorcio de Aguas Bilbao Bizkaia. Gestión de ría y pluviales."
   },
@@ -251,7 +267,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390173+00:00",
+    "fetched_at": "2026-12-02T00:30:56.561735+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -267,7 +283,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390338+00:00",
+    "fetched_at": "2026-12-02T00:30:56.561926+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -283,7 +299,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390517+00:00",
+    "fetched_at": "2026-12-02T00:30:56.562109+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Plan de Adaptación al Cambio Climático de Bilbao vigente."
   },
@@ -299,7 +315,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390606+00:00",
+    "fetched_at": "2026-12-02T00:30:56.562202+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -315,7 +331,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390643+00:00",
+    "fetched_at": "2026-12-02T00:30:56.562238+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -331,7 +347,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:21.390708+00:00",
+    "fetched_at": "2026-12-02T00:30:56.562307+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -347,7 +363,7 @@
     "budget": "",
     "call_id": "CEF-T-2024-AFIFGEN",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.910501+00:00",
+    "fetched_at": "2026-12-02T00:30:58.914244+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -363,7 +379,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.910581+00:00",
+    "fetched_at": "2026-12-02T00:30:58.914318+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -379,7 +395,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.910705+00:00",
+    "fetched_at": "2026-12-02T00:30:58.914432+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
   },
@@ -395,7 +411,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.910998+00:00",
+    "fetched_at": "2026-12-02T00:30:58.914804+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -411,7 +427,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911210+00:00",
+    "fetched_at": "2026-12-02T00:30:58.914964+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -427,7 +443,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911338+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915086+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -443,7 +459,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911353+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915102+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -459,7 +475,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911368+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915117+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -475,7 +491,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911382+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915130+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -491,7 +507,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911396+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915144+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -507,7 +523,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911409+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915158+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -523,7 +539,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911425+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915173+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -539,7 +555,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911444+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915191+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -555,23 +571,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911592+00:00",
-    "relevance_level": "INFO",
-    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
-  },
-  {
-    "id": "919917446",
-    "title": "REGIONALVERKEHR KOLN GMBH",
-    "status": "Unknown",
-    "programme": "",
-    "deadline": "",
-    "description": "REGIONALVERKEHR KOLN GMBH",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/919917446",
-    "action_type": "",
-    "budget": "",
-    "call_id": "",
-    "tags": "",
-    "fetched_at": "2026-11-30T17:30:23.911812+00:00",
+    "fetched_at": "2026-12-02T00:30:58.915342+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -587,7 +587,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:26.187380+00:00",
+    "fetched_at": "2026-12-02T00:31:00.931206+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -603,7 +603,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:26.187416+00:00",
+    "fetched_at": "2026-12-02T00:31:00.931239+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -619,7 +619,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.729921+00:00",
+    "fetched_at": "2026-12-02T00:31:05.282337+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -635,7 +635,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.729982+00:00",
+    "fetched_at": "2026-12-02T00:31:05.282391+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -651,7 +651,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.730130+00:00",
+    "fetched_at": "2026-12-02T00:31:05.282510+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -667,7 +667,7 @@
     "budget": "",
     "call_id": "EEA/2025/MVP/0001-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.730231+00:00",
+    "fetched_at": "2026-12-02T00:31:05.282627+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Margen izquierda con pasado industrial. Potencial reconversión."
   },
@@ -683,23 +683,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.730444+00:00",
-    "relevance_level": "INFO",
-    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
-  },
-  {
-    "id": "54353",
-    "title": "Under the call SMP-COSME-2024-CLUSTER, shall proposals submitted under Strand 1 focus on net-zero technologies and critical raw technologies, or one of the two? If we choose net-zero technologies, on how many of them should we focus (one or more)?",
-    "status": "Unknown",
-    "programme": "",
-    "deadline": "",
-    "description": "Under the call SMP-COSME-2024-CLUSTER, shall proposals submitted under Strand 1 focus on net-zero technologies and critical raw technologies, or one of the two? If we choose net-zero technologies, on how many of them should we focus (one or more)?",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/54353",
-    "action_type": "",
-    "budget": "",
-    "call_id": "",
-    "tags": "",
-    "fetched_at": "2026-11-30T17:30:30.730849+00:00",
+    "fetched_at": "2026-12-02T00:31:05.282862+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -715,7 +699,7 @@
     "budget": "",
     "call_id": "CERV-2024-CITIZENS-TOWN-NT",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:32.289972+00:00",
+    "fetched_at": "2026-12-02T00:31:06.771239+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -731,7 +715,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:32.290371+00:00",
+    "fetched_at": "2026-12-02T00:31:06.771714+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -747,7 +731,7 @@
     "budget": "",
     "call_id": "SMP-COSME-2024-REC",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:34.651124+00:00",
+    "fetched_at": "2026-12-02T00:31:08.960902+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Estrategia energética municipal incluye comunidades energéticas locales."
   },
@@ -763,7 +747,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:36.357081+00:00",
+    "fetched_at": "2026-12-02T00:31:10.586259+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -779,7 +763,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:36.358848+00:00",
+    "fetched_at": "2026-12-02T00:31:10.588363+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -795,7 +779,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:36.358864+00:00",
+    "fetched_at": "2026-12-02T00:31:10.588380+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -811,7 +795,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918547+00:00",
+    "fetched_at": "2026-12-02T00:31:14.004585+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -827,7 +811,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918590+00:00",
+    "fetched_at": "2026-12-02T00:31:14.004650+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -843,7 +827,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918895+00:00",
+    "fetched_at": "2026-12-02T00:31:14.004969+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -859,7 +843,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918932+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005005+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -875,7 +859,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918964+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005034+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -891,7 +875,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.918979+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005048+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -907,7 +891,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.919078+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005132+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -923,7 +907,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.919128+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005179+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -939,7 +923,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:39.919262+00:00",
+    "fetched_at": "2026-12-02T00:31:14.005302+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -955,7 +939,7 @@
     "budget": "",
     "call_id": "PPPA-2025-IGF-IBA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013476+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053559+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -971,7 +955,7 @@
     "budget": "",
     "call_id": "EC-REGIO/2025/MVP/0023-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013528+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053625+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -987,7 +971,7 @@
     "budget": "",
     "call_id": "EC-REGIO/2025/MVP/0036-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013545+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053644+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1003,7 +987,7 @@
     "budget": "",
     "call_id": "EC-REGIO/2024/MVP/0031-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013602+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053707+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1019,7 +1003,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013630+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053734+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1035,7 +1019,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013647+00:00",
+    "fetched_at": "2026-12-02T00:31:15.053751+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1051,7 +1035,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.013991+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054121+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1067,7 +1051,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014147+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054263+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1083,7 +1067,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014208+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054329+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1099,7 +1083,7 @@
     "budget": "",
     "call_id": "ERDFTA-2024-IVY-IBA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014247+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054369+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1115,7 +1099,7 @@
     "budget": "",
     "call_id": "EC-REGIO/2026/MVP/0069-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014357+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054490+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1131,7 +1115,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014466+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054599+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1147,7 +1131,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:41.014552+00:00",
+    "fetched_at": "2026-12-02T00:31:15.054708+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1163,7 +1147,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.746674+00:00",
+    "fetched_at": "2026-12-02T00:31:22.256975+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1179,7 +1163,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.746698+00:00",
+    "fetched_at": "2026-12-02T00:31:22.256999+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1195,7 +1179,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.746741+00:00",
+    "fetched_at": "2026-12-02T00:31:22.257055+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1211,7 +1195,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.746894+00:00",
+    "fetched_at": "2026-12-02T00:31:22.257217+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Aplicable a Petronor/Repsol (Muskiz) y Puerto de Bilbao."
   },
@@ -1227,7 +1211,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.747226+00:00",
+    "fetched_at": "2026-12-02T00:31:22.257542+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1243,7 +1227,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:48.747477+00:00",
+    "fetched_at": "2026-12-02T00:31:22.257850+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1259,7 +1243,39 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:50.403635+00:00",
+    "fetched_at": "2026-12-02T00:31:23.711656+00:00",
+    "relevance_level": "MUY ALTA",
+    "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
+  },
+  {
+    "id": "30011el",
+    "title": "Εγγραφείτε ως εμπειρογνώμονας για το CEF Transport!",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "Εγγραφείτε ως εμπειρογνώμονας για το CEF Transport!",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/30011el",
+    "action_type": "",
+    "budget": "",
+    "call_id": "",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:31:23.711727+00:00",
+    "relevance_level": "MUY ALTA",
+    "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
+  },
+  {
+    "id": "30011ro",
+    "title": "Înscrieți-vă ca expert pentru CEF Transport!",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "Înscrieți-vă ca expert pentru CEF Transport!",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/30011ro",
+    "action_type": "",
+    "budget": "",
+    "call_id": "",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:31:23.711851+00:00",
     "relevance_level": "MUY ALTA",
     "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
   },
@@ -1275,9 +1291,41 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:50.404270+00:00",
+    "fetched_at": "2026-12-02T00:31:23.712299+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
+  },
+  {
+    "id": "17740ga",
+    "title": "Glao Shaoráid um Bonneagar Breoslaí Malartacha Iompair SCE – Nuashonrú ar an léarscáil incháilitheachta d’Fheithiclí Tromshaothair",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "Glao Shaoráid um Bonneagar Breoslaí Malartacha Iompair SCE – Nuashonrú ar an léarscáil incháilitheachta d’Fheithiclí Tromshaothair",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/17740ga",
+    "action_type": "",
+    "budget": "",
+    "call_id": "",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:31:23.712498+00:00",
+    "relevance_level": "INFO",
+    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
+  },
+  {
+    "id": "30011cs",
+    "title": "Zaregistrujte se jako odborník na CEF Transport!",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "Zaregistrujte se jako odborník na CEF Transport!",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/30011cs",
+    "action_type": "",
+    "budget": "",
+    "call_id": "",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:31:23.712545+00:00",
+    "relevance_level": "MUY ALTA",
+    "relevance_note": "Bilbao es nodo TEN-T. Infraestructuras de transporte elegibles."
   },
   {
     "id": "48508",
@@ -1291,7 +1339,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:50.404701+00:00",
+    "fetched_at": "2026-12-02T00:31:23.712836+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1307,7 +1355,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:50.404725+00:00",
+    "fetched_at": "2026-12-02T00:31:23.712858+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1323,7 +1371,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:52.356181+00:00",
+    "fetched_at": "2026-12-02T00:31:25.596926+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1339,7 +1387,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:52.357770+00:00",
+    "fetched_at": "2026-12-02T00:31:25.598668+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Infraestructuras energéticas del País Vasco potencialmente elegibles."
   },
@@ -1355,7 +1403,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:52.358118+00:00",
+    "fetched_at": "2026-12-02T00:31:25.599059+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1371,7 +1419,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:53.271543+00:00",
+    "fetched_at": "2026-12-02T00:31:26.498683+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1387,7 +1435,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:53.271828+00:00",
+    "fetched_at": "2026-12-02T00:31:26.498960+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyecto BIM/GIS de Bilbao. Complementa estrategia digital."
   },
@@ -1403,7 +1451,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:53.271892+00:00",
+    "fetched_at": "2026-12-02T00:31:26.499025+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1419,7 +1467,7 @@
     "budget": "",
     "call_id": "DIGITAL-2021-SKILLS-01",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:55.539720+00:00",
+    "fetched_at": "2026-12-02T00:31:28.611457+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyecto BIM/GIS de Bilbao. Complementa estrategia digital."
   },
@@ -1435,7 +1483,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:55.539836+00:00",
+    "fetched_at": "2026-12-02T00:31:28.611574+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyecto BIM/GIS de Bilbao. Complementa estrategia digital."
   },
@@ -1451,7 +1499,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:55.540082+00:00",
+    "fetched_at": "2026-12-02T00:31:28.611829+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyecto BIM/GIS de Bilbao. Complementa estrategia digital."
   },
@@ -1467,7 +1515,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:55.540656+00:00",
+    "fetched_at": "2026-12-02T00:31:28.612450+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Proyecto BIM/GIS de Bilbao. Complementa estrategia digital."
   },
@@ -1483,7 +1531,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740843+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813899+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1499,7 +1547,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740858+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813914+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1515,7 +1563,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740871+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813926+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1531,7 +1579,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740883+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813938+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1547,7 +1595,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740895+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813949+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1563,7 +1611,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740906+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813961+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1579,7 +1627,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740918+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813973+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1595,7 +1643,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740930+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813985+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1611,7 +1659,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740942+00:00",
+    "fetched_at": "2026-12-02T00:31:29.813997+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1627,7 +1675,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740959+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814009+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1643,7 +1691,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740977+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814022+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1659,7 +1707,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.740989+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814034+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1675,7 +1723,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741001+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814046+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1691,7 +1739,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741013+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814058+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1707,7 +1755,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741024+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814069+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1723,7 +1771,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741060+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814081+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1739,7 +1787,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741074+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814092+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1755,7 +1803,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741086+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814104+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1771,7 +1819,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741097+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814116+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1787,7 +1835,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741110+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814128+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1803,7 +1851,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741122+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814140+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1819,7 +1867,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741134+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814152+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1835,7 +1883,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741147+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814164+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1851,7 +1899,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741159+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814176+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1867,7 +1915,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741171+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814188+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1883,7 +1931,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741182+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814199+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1899,7 +1947,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:56.741193+00:00",
+    "fetched_at": "2026-12-02T00:31:29.814210+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Corredor Vasco del Hidrógeno. Petronor y Puerto de Bilbao involucrados."
   },
@@ -1915,7 +1963,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536183+00:00",
+    "fetched_at": "2026-12-02T00:31:32.440764+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Aplicable a rehabilitación de edificios municipales."
   },
@@ -1931,7 +1979,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536479+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441044+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1947,7 +1995,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536520+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441082+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1963,7 +2011,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536633+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441203+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -1979,7 +2027,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536666+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441236+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Aplicable a rehabilitación de edificios municipales."
   },
@@ -1995,7 +2043,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536948+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441273+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2011,7 +2059,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536969+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441537+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2027,7 +2075,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.536993+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441561+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Aplicable a rehabilitación de edificios municipales."
   },
@@ -2043,7 +2091,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537271+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441873+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2059,7 +2107,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537289+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441893+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2075,7 +2123,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537341+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441949+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2091,7 +2139,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537354+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441964+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2107,7 +2155,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537372+00:00",
+    "fetched_at": "2026-12-02T00:31:32.441982+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2123,7 +2171,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.537403+00:00",
+    "fetched_at": "2026-12-02T00:31:32.442010+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2139,7 +2187,7 @@
     "budget": "",
     "call_id": "H2020-LC-SC3-2018-RES-SingleStage",
     "tags": "",
-    "fetched_at": "2026-11-30T17:30:59.538167+00:00",
+    "fetched_at": "2026-12-02T00:31:32.442813+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2155,7 +2203,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.812729+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458413+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2171,7 +2219,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.812872+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458537+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2187,7 +2235,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.812893+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458554+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2203,7 +2251,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.812955+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458636+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2219,7 +2267,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.812991+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458673+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2235,7 +2283,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.813031+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458716+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2251,7 +2299,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.813061+00:00",
+    "fetched_at": "2026-12-02T00:31:34.458733+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2267,7 +2315,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.814840+00:00",
+    "fetched_at": "2026-12-02T00:31:34.460683+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2283,7 +2331,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:01.815067+00:00",
+    "fetched_at": "2026-12-02T00:31:34.460849+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2299,7 +2347,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:03.693749+00:00",
+    "fetched_at": "2026-12-02T00:31:36.093423+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Bilbao tiene Plan de Economía Circular y proyectos en Mercabilbao."
   },
@@ -2315,7 +2363,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:03.693820+00:00",
+    "fetched_at": "2026-12-02T00:31:36.093484+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Bilbao tiene Plan de Economía Circular y proyectos en Mercabilbao."
   },
@@ -2331,7 +2379,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:03.694767+00:00",
+    "fetched_at": "2026-12-02T00:31:36.094521+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Bilbao tiene Plan de Economía Circular y proyectos en Mercabilbao."
   },
@@ -2347,7 +2395,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:05.284055+00:00",
+    "fetched_at": "2026-12-02T00:31:37.674717+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2363,7 +2411,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:05.284971+00:00",
+    "fetched_at": "2026-12-02T00:31:37.675729+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2379,7 +2427,7 @@
     "budget": "",
     "call_id": "LIFE-TA-2020",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699881+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157351+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Bilbao tiene historial de inundaciones (ría del Nervión). Planes activos."
   },
@@ -2395,7 +2443,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699904+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157372+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2411,7 +2459,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699959+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157427+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2427,7 +2475,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699973+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157441+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2443,7 +2491,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699986+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157455+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2459,7 +2507,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.699999+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157468+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2475,7 +2523,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700012+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157480+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2491,7 +2539,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700024+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157492+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2507,7 +2555,7 @@
     "budget": "",
     "call_id": "EC-ENEST/BEG/2025/EA-RP/0052-PIN",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700192+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157664+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "Bilbao tiene historial de inundaciones (ría del Nervión). Planes activos."
   },
@@ -2523,7 +2571,7 @@
     "budget": "",
     "call_id": "UCPM-2017-EX-AG",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700416+00:00",
+    "fetched_at": "2026-12-02T00:31:39.157966+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2539,7 +2587,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700700+00:00",
+    "fetched_at": "2026-12-02T00:31:39.158230+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2555,7 +2603,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700716+00:00",
+    "fetched_at": "2026-12-02T00:31:39.158280+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2571,7 +2619,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700863+00:00",
+    "fetched_at": "2026-12-02T00:31:39.158406+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2587,7 +2635,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700879+00:00",
+    "fetched_at": "2026-12-02T00:31:39.158422+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2603,7 +2651,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:06.700893+00:00",
+    "fetched_at": "2026-12-02T00:31:39.158436+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2619,7 +2667,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:18.450127+00:00",
+    "fetched_at": "2026-12-02T00:31:50.442048+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Margen izquierda con pasado industrial. Potencial reconversión."
   },
@@ -2635,7 +2683,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:18.450327+00:00",
+    "fetched_at": "2026-12-02T00:31:50.442230+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Margen izquierda con pasado industrial. Potencial reconversión."
   },
@@ -2651,7 +2699,7 @@
     "budget": "",
     "call_id": "ESF-2023-SUPPLY-DEMAND",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:18.450994+00:00",
+    "fetched_at": "2026-12-02T00:31:50.442988+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Margen izquierda con pasado industrial. Potencial reconversión."
   },
@@ -2667,7 +2715,7 @@
     "budget": "",
     "call_id": "IMREG-2022-INFOME",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:20.134238+00:00",
+    "fetched_at": "2026-12-02T00:31:52.090432+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "País Vasco es región en transición. Fondos FEDER disponibles."
   },
@@ -2683,7 +2731,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:21.474517+00:00",
+    "fetched_at": "2026-12-02T00:31:53.322656+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2699,7 +2747,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:21.475505+00:00",
+    "fetched_at": "2026-12-02T00:31:53.323789+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2715,7 +2763,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:21.475523+00:00",
+    "fetched_at": "2026-12-02T00:31:53.323808+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2731,7 +2779,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:23.924274+00:00",
+    "fetched_at": "2026-12-02T00:31:55.542940+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2747,7 +2795,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:23.924347+00:00",
+    "fetched_at": "2026-12-02T00:31:55.543013+00:00",
     "relevance_level": "MEDIA",
     "relevance_note": "Aplicable a Petronor/Repsol (Muskiz) y Puerto de Bilbao."
   },
@@ -2763,7 +2811,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:23.924450+00:00",
+    "fetched_at": "2026-12-02T00:31:55.543123+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2779,7 +2827,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:23.924603+00:00",
+    "fetched_at": "2026-12-02T00:31:55.543293+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2795,7 +2843,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:25.622631+00:00",
+    "fetched_at": "2026-12-02T00:31:57.160569+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2811,7 +2859,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:25.622655+00:00",
+    "fetched_at": "2026-12-02T00:31:57.160593+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2827,7 +2875,7 @@
     "budget": "",
     "call_id": "CINEA/2026/OP/0018-PIN",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:25.622714+00:00",
+    "fetched_at": "2026-12-02T00:31:57.160698+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2843,7 +2891,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:25.622839+00:00",
+    "fetched_at": "2026-12-02T00:31:57.160829+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2859,7 +2907,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:25.624189+00:00",
+    "fetched_at": "2026-12-02T00:31:57.162307+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2875,7 +2923,7 @@
     "budget": "",
     "call_id": "HORIZON-MISS-2021-SOIL-02",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:27.789790+00:00",
+    "fetched_at": "2026-12-02T00:31:59.208187+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2891,7 +2939,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:27.790207+00:00",
+    "fetched_at": "2026-12-02T00:31:59.208585+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2907,7 +2955,7 @@
     "budget": "",
     "call_id": "EC-JRC/2026/LVP/3876-EXA",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:30.954614+00:00",
+    "fetched_at": "2026-12-02T00:32:02.188037+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "NEB combina sostenibilidad + diseño + inclusion. Ideal para regeneracion urbana Bilbao (Zorrotzaurre, Casco Viejo)."
   },
@@ -2923,7 +2971,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:30.954696+00:00",
+    "fetched_at": "2026-12-02T00:32:02.188096+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "NEB combina sostenibilidad + diseño + inclusion. Ideal para regeneracion urbana Bilbao (Zorrotzaurre, Casco Viejo)."
   },
@@ -2939,7 +2987,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:30.954722+00:00",
+    "fetched_at": "2026-12-02T00:32:02.188122+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "NEB combina sostenibilidad + diseño + inclusion. Ideal para regeneracion urbana Bilbao (Zorrotzaurre, Casco Viejo)."
   },
@@ -2955,7 +3003,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:30.954828+00:00",
+    "fetched_at": "2026-12-02T00:32:02.188218+00:00",
     "relevance_level": "ALTA",
     "relevance_note": "NEB combina sostenibilidad + diseño + inclusion. Ideal para regeneracion urbana Bilbao (Zorrotzaurre, Casco Viejo)."
   },
@@ -2971,7 +3019,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.360797+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521196+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -2987,7 +3035,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.360831+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521267+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3003,7 +3051,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.360917+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521313+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3019,7 +3067,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361008+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521412+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3035,7 +3083,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361066+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521458+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3051,7 +3099,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361088+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521480+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3067,23 +3115,7 @@
     "budget": "",
     "call_id": "EU4H-2022-PJ-3",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361116+00:00",
-    "relevance_level": "INFO",
-    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
-  },
-  {
-    "id": "892931076",
-    "title": "MUNICIPIO DE VILA DE REI",
-    "status": "Unknown",
-    "programme": "",
-    "deadline": "",
-    "description": "MUNICIPIO DE VILA DE REI",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/892931076",
-    "action_type": "",
-    "budget": "",
-    "call_id": "",
-    "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361164+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521513+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3099,7 +3131,23 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361180+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521566+00:00",
+    "relevance_level": "INFO",
+    "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
+  },
+  {
+    "id": "892931076",
+    "title": "MUNICIPIO DE VILA DE REI",
+    "status": "Unknown",
+    "programme": "",
+    "deadline": "",
+    "description": "MUNICIPIO DE VILA DE REI",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/892931076",
+    "action_type": "",
+    "budget": "",
+    "call_id": "",
+    "tags": "",
+    "fetched_at": "2026-12-02T00:32:03.521580+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3115,7 +3163,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361225+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521682+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3131,7 +3179,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361269+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521702+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3147,7 +3195,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361325+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521762+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3163,7 +3211,7 @@
     "budget": "",
     "call_id": "",
     "tags": "",
-    "fetched_at": "2026-11-30T17:31:32.361388+00:00",
+    "fetched_at": "2026-12-02T00:32:03.521828+00:00",
     "relevance_level": "INFO",
     "relevance_note": "Revisar relevancia para el Ayuntamiento de Bilbao."
   },
@@ -3198,7 +3246,7 @@
     "relevance_level": "ALTA"
   },
   {
-    "id": "EUS-29848",
+    "id": "EUS-24329",
     "title": "EDUCACION. ERASMUS PLUS 2027. Las convocatorias abarcan formación, actividades de juventud y deporte, movilidad transestatal, voluntariado, cooperación, innovación, incluida la de gobernanza o polític",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3213,7 +3261,7 @@
     "relevance_level": "ALTA"
   },
   {
-    "id": "EUS-00063",
+    "id": "EUS-05069",
     "title": "Programa ONEKIN 2026 - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización, innovación y emprendimiento en las cadenas de valor de la alimentación",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3228,7 +3276,7 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-57840",
+    "id": "EUS-83823",
     "title": "Horizon Europe. EIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup, y anuncia mejoras en sus líneas de ayuda en la fase final del programa 2021-2027 de Horizon, en es",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3243,7 +3291,7 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-21433",
+    "id": "EUS-03540",
     "title": "CHIPS. EuroCDP, Plataforma público-privada de inversión en diseño de chips de la UE, movilizará ayudas públicas para esta tecnología, la microelectrónica y los materiales semiconductores que la susten",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3258,7 +3306,7 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-17950",
+    "id": "EUS-20013",
     "title": "EGUZKI HOTZ - Programa de ayudas a la generación eléctrica para autoconsumo y la electrificación de los consumos térmicos mediante energías renovables.",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3273,7 +3321,7 @@
     "relevance_level": "ALTA"
   },
   {
-    "id": "EUS-56550",
+    "id": "EUS-19544",
     "title": "Programa de movilidad del personal investigador doctor (2027).",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3288,7 +3336,7 @@
     "relevance_level": "ALTA"
   },
   {
-    "id": "EUS-86020",
+    "id": "EUS-83477",
     "title": "Subvenciones dirigidas a la producción de materiales didácticos digitales en euskera para niveles no universitarios. Propiedad de Productoras (EIMA Digitala PP-2026)",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3303,7 +3351,7 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-65271",
+    "id": "EUS-93618",
     "title": "T-MED Plataforma de Inversión es un nuevo instrumento de la UE para la transición energética en la ribera sur mediterránea, con aportaciones públicas y privadas, en el marco del Pacto por el Mediterrá",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3318,7 +3366,7 @@
     "relevance_level": "ALTA"
   },
   {
-    "id": "EUS-80624",
+    "id": "EUS-82973",
     "title": "Las ayudas directas de la Política Agraria Común de la UE tienen ya un calendario anunciado por el Gobierno Vasco, con los anticipos disponibles desde el 16.10.26  por valor de 26,7 millones de euros,",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3333,7 +3381,7 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-49813",
+    "id": "EUS-32170",
     "title": "LIFE. El mayor programa ambiental de la UE seguirá financiando proyectos para los que tiene presupuesto en 2026 y 2027, como los 135 recién anunciados, entre los que hay varios de Euskadi, en su mayor",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
@@ -3348,12 +3396,12 @@
     "relevance_level": "MUY ALTA"
   },
   {
-    "id": "EUS-26331",
-    "title": "suministro arbolado",
+    "id": "EUS-10082",
+    "title": "SUMINISTRO de 12 contenedores para el Garbigune del vertedero de Lapatx,",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
     "deadline": "",
-    "url": "https://www.euskadi.eus/anuncio_contratacion/suministro-arbolado/expcm553241/web01-tramite/es/",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/suministro-12-contenedores-garbigune-del-vertedero-lapatx/web01-tramite/es/",
     "programme": "Euskadi",
     "budget": "",
     "action_type": "Licitacion Euskadi",
@@ -3363,12 +3411,27 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-18936",
-    "title": "Tabique pladur  y aislamiento termico. falso techo pladur inclinado y aislamiento termico. trasdosasos y aislamiento termico. falso techo pladur liso. plataforma elevadora",
+    "id": "EUS-17490",
+    "title": "Subsanación de las deficiencias encontradas en las inspecciones periódicas reglamentarias de las instalaciones térmicas de los edificios municipales.",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
     "deadline": "",
-    "url": "https://www.euskadi.eus/anuncio_contratacion/tabique-pladur-y-aislamiento-termico-falso-techo-pladur-inclinado-y-aislamiento-termico-trasdosasos-y-aislamiento-termico-falso-techo-pladur-liso-plataforma-elevadora/web01-tramite/es/",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/subsanacion-deficiencias-encontradas-inspecciones-periodicas-reglamentarias-instalaciones-termicas-edificios-municipales/web01-tramite/es/",
+    "programme": "Euskadi",
+    "budget": "",
+    "action_type": "Licitacion Euskadi",
+    "call_id": "",
+    "tags": "energia",
+    "source": "KontratazioA",
+    "relevance_level": "ALTA"
+  },
+  {
+    "id": "EUS-41392",
+    "title": "Sustitución de la centralita de control de la caldera de la EIMU Txikitxu",
+    "description": "Gobierno Vasco / Sector Publico Euskadi",
+    "status": "Open",
+    "deadline": "",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/sustitucion-centralita-control-caldera-eimu-txikitxu/web01-tramite/es/",
     "programme": "Euskadi",
     "budget": "",
     "action_type": "Licitacion Euskadi",
@@ -3378,12 +3441,12 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-34997",
-    "title": "midas mr18. mezclador digital con dieciocho entradas para tabletas ipad/ android. maleta fligcase flyht pro casa para midas xr18",
+    "id": "EUS-26051",
+    "title": "Prestación del servicio de limpieza de la sede de Unibasq-Agencia de Calidad del Sistema Universitario Vasco, situada en la calle San Prudencio n.º 8 de Vitoria-Gasteiz.",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
     "deadline": "",
-    "url": "https://www.euskadi.eus/anuncio_contratacion/midas-mr18-mezclador-digital-dieciocho-entradas-tabletas-ipad-android-maleta-fligcase-flyht-pro-casa-midas-xr18/web01-tramite/es/",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/prestacion-del-servicio-limpieza-sede-unibasq-agencia-calidad-del-sistema-universitario-vasco-situada-calle-san-prudencio-n-8-vitoria-gasteiz/web01-tramite/es/",
     "programme": "Euskadi",
     "budget": "",
     "action_type": "Licitacion Euskadi",
@@ -3393,12 +3456,27 @@
     "relevance_level": "MEDIA"
   },
   {
-    "id": "EUS-29697",
-    "title": "Contratación, por lotes, de los servicios de asistencia técnica en los ámbitos de obras y arquitectura, ingeniería energética y de instalaciones, e ingeniería en telecomunicaciones en actividades de g",
+    "id": "EUS-61522",
+    "title": "Colocación de tutores para plantas de viñedo en zona verde municipal de Sotera de la Mier",
     "description": "Gobierno Vasco / Sector Publico Euskadi",
     "status": "Open",
     "deadline": "",
-    "url": "https://www.euskadi.eus/anuncio_contratacion/contratacion-lotes-servicios-asistencia-tecnica-ambitos-obras-y-arquitectura-ingenieria-energetica-y-instalaciones-e-ingenieria-telecomunicaciones-actividades-gestion-y-mantenimiento-edificios-y-actividades/web01-tramite/es/",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/colocacion-tutores-plantas-vinedo-zona-verde-municipal-sotera-mier/web01-tramite/es/",
+    "programme": "Euskadi",
+    "budget": "",
+    "action_type": "Licitacion Euskadi",
+    "call_id": "",
+    "tags": "energia",
+    "source": "KontratazioA",
+    "relevance_level": "MEDIA"
+  },
+  {
+    "id": "EUS-26606",
+    "title": "Adecuación de la instalación eléctrica en Edificio Ramón Real de Asua",
+    "description": "Gobierno Vasco / Sector Publico Euskadi",
+    "status": "Open",
+    "deadline": "",
+    "url": "https://www.euskadi.eus/anuncio_contratacion/adecuacion-instalacion-electrica-edificio-ramon-real-asua/web01-tramite/es/",
     "programme": "Euskadi",
     "budget": "",
     "action_type": "Licitacion Euskadi",
